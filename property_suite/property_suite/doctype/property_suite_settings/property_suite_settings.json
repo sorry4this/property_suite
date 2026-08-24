@@ -1,0 +1,178 @@
+{
+ "actions": [],
+ "creation": "2026-08-24 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "alerts_section",
+  "alert_window_days",
+  "expiring_soon_days",
+  "snooze_days",
+  "alerts_cb",
+  "enable_bell_alerts",
+  "enable_login_popup",
+  "maintenance_section",
+  "maintenance_folder_name",
+  "rental_section",
+  "rent_item_code",
+  "rent_uom",
+  "contract_rent_field",
+  "rental_cb",
+  "rent_income_account",
+  "invoice_due_days",
+  "dashboard_section",
+  "quick_access_folders",
+  "floors_section",
+  "excluded_floors",
+  "unassigned_floor_label"
+ ],
+ "fields": [
+  {
+   "fieldname": "alerts_section",
+   "fieldtype": "Section Break",
+   "label": "Expiry Alerts"
+  },
+  {
+   "fieldname": "alert_window_days",
+   "fieldtype": "Int",
+   "label": "Alert Window (days)",
+   "default": "120",
+   "description": "How far ahead to look for expiring contracts."
+  },
+  {
+   "fieldname": "expiring_soon_days",
+   "fieldtype": "Int",
+   "label": "Expiring Soon Threshold (days)",
+   "default": "30",
+   "description": "A maintenance contract within this many days is marked Expiring Soon."
+  },
+  {
+   "fieldname": "snooze_days",
+   "fieldtype": "Int",
+   "label": "Snooze Duration (days)",
+   "default": "30",
+   "description": "How long the 'remind me later' option hides a popup alert."
+  },
+  {
+   "fieldname": "alerts_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_bell_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Daily Bell Notifications",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_login_popup",
+   "fieldtype": "Check",
+   "label": "Enable Login Popup",
+   "default": "1"
+  },
+  {
+   "fieldname": "maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance Contracts"
+  },
+  {
+   "fieldname": "maintenance_folder_name",
+   "fieldtype": "Data",
+   "label": "Attachment Folder Name",
+   "description": "Files attached to a Maintenance Contract are filed into this File folder. Leave blank to disable routing."
+  },
+  {
+   "fieldname": "rental_section",
+   "fieldtype": "Section Break",
+   "label": "Rental Invoicing",
+   "description": "Used when a Contract is selected on a Sales Invoice. Leave blank to disable auto-fill."
+  },
+  {
+   "fieldname": "rent_item_code",
+   "fieldtype": "Link",
+   "options": "Item",
+   "label": "Rent Item"
+  },
+  {
+   "fieldname": "rent_uom",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "label": "Rent UOM"
+  },
+  {
+   "fieldname": "contract_rent_field",
+   "fieldtype": "Data",
+   "label": "Contract Rent Field",
+   "description": "Fieldname on Contract holding the rent amount, e.g. a custom field added for this client."
+  },
+  {
+   "fieldname": "rental_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rent_income_account",
+   "fieldtype": "Link",
+   "options": "Account",
+   "label": "Rent Income Account"
+  },
+  {
+   "fieldname": "invoice_due_days",
+   "fieldtype": "Int",
+   "label": "Invoice Due Days",
+   "default": "7",
+   "description": "Due date offset for invoices linked to a contract. 0 disables."
+  },
+  {
+   "fieldname": "dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Quick Access"
+  },
+  {
+   "fieldname": "quick_access_folders",
+   "fieldtype": "Table",
+   "options": "Property Suite Folder",
+   "label": "Quick Access Folders"
+  },
+  {
+   "fieldname": "floors_section",
+   "fieldtype": "Section Break",
+   "label": "Floor Availability"
+  },
+  {
+   "fieldname": "excluded_floors",
+   "fieldtype": "Small Text",
+   "label": "Excluded Floors",
+   "description": "One floor level per line. These are left out of the floor availability card."
+  },
+  {
+   "fieldname": "unassigned_floor_label",
+   "fieldtype": "Data",
+   "label": "Unassigned Floor Label",
+   "default": "Unassigned",
+   "description": "Label used for properties with no floor level set."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-08-24 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Property Suite",
+ "name": "Property Suite Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

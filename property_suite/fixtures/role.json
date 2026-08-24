@@ -1,0 +1,44 @@
+[
+ {
+  "doctype": "Role",
+  "name": "Property Manager",
+  "role_name": "Property Manager",
+  "desk_access": 1,
+  "is_custom": 1
+ },
+ {
+  "doctype": "Role",
+  "name": "Property User",
+  "role_name": "Property User",
+  "desk_access": 1,
+  "is_custom": 1
+ },
+ {
+  "doctype": "Role",
+  "name": "Property Viewer",
+  "role_name": "Property Viewer",
+  "desk_access": 1,
+  "is_custom": 1
+ },
+ {
+  "doctype": "Role",
+  "name": "Dashboard Viewer",
+  "role_name": "Dashboard Viewer",
+  "desk_access": 1,
+  "is_custom": 1
+ },
+ {
+  "doctype": "Role",
+  "name": "Dashboard Block Viewer",
+  "role_name": "Dashboard Block Viewer",
+  "desk_access": 1,
+  "is_custom": 1
+ },
+ {
+  "doctype": "Role",
+  "name": "Employee - Limited",
+  "role_name": "Employee - Limited",
+  "desk_access": 1,
+  "is_custom": 1
+ }
+]
