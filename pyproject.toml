@@ -1,11 +1,15 @@
 [project]
 name = "property_suite"
-authors = [{ name = "Property Suite", email = "you@example.com" }]
+authors = [
+    { name = "Property Suite", email = "you@example.com" }
+]
 description = "Property, rental and maintenance-contract extensions for ERPNext"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
-dependencies = []
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
 
 [build-system]
 requires = ["flit_core >=3.4,<4"]
@@ -19,5 +23,25 @@ erpnext = ">=15.0.0,<16.0.0"
 line-length = 110
 target-version = "py310"
 
+[tool.ruff.lint]
+select = [
+    "F",
+    "E",
+    "W",
+    "I",
+    "UP",
+    "B",
+]
+ignore = [
+    "B904", # raise inside except without from
+    "E101", # indentation contains mixed spaces and tabs
+    "E501", # line too long
+    "F401", # "unused" imports
+    "W191", # indentation contains tabs
+]
+typing-modules = ["frappe.types.DF"]
+
 [tool.ruff.format]
+quote-style = "double"
 indent-style = "tab"
+docstring-code-format = true
