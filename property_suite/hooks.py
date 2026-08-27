@@ -35,6 +35,17 @@ fixtures = [
 		"Floor Availability Card",
 		"Floor Availability Employee",
 	]]]},
+	{"dt": "Custom Field", "filters": [["dt", "in", [
+		"Contract", "Utility Property", "Utility Service Request",
+		"Sales Invoice", "Sales Invoice Item", "Sales Order", "Sales Order Item",
+		"Item Price", "Item", "Item Group", "File", "Auto Repeat",
+		"Customer", "Contact", "Issue", "Warranty Claim", "BOM",
+	]]]},
+	{"dt": "Property Setter", "filters": [["doc_type", "in", [
+		"Utility Property", "Contract", "Utility Service Request", "File",
+		"Auto Repeat", "Sales Invoice",
+	]]]},
+	{"dt": "Notification", "filters": [["name", "in", ["Tenancy Ending"]]]},
 	{"dt": "Role", "filters": [["name", "in", [
 		"Property Manager",
 		"Property User",

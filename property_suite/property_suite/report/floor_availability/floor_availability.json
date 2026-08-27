@@ -1,0 +1,27 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2026-08-24 00:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-08-24 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Property Suite",
+ "name": "Floor Availability",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Utility Property",
+ "report_name": "Floor Availability",
+ "report_type": "Script Report",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "Property Manager"},
+  {"role": "Property User"},
+  {"role": "Property Viewer"}
+ ]
+}

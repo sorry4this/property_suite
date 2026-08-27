@@ -1,0 +1,351 @@
+[
+ {
+  "depends_on": "eval:doc.enable_increment",
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "adjustment_rule",
+  "fieldtype": "Link",
+  "insert_after": "enable_increment",
+  "label": "Billing Adjustment Rule",
+  "name": "Auto Repeat-adjustment_rule",
+  "options": "Billing Adjustment Rule"
+ },
+ {
+  "depends_on": "eval:doc.enable_increment",
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "contract_end_date",
+  "fieldtype": "Date",
+  "insert_after": "contract_start_date",
+  "label": "Contract End Date",
+  "name": "Auto Repeat-contract_end_date"
+ },
+ {
+  "depends_on": "eval:doc.enable_increment",
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "contract_start_date",
+  "fieldtype": "Date",
+  "insert_after": "invoice_generation_col",
+  "label": "Contract Start Date",
+  "name": "Auto Repeat-contract_start_date"
+ },
+ {
+  "default": "0",
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "enable_increment",
+  "fieldtype": "Check",
+  "insert_after": "increment_tab",
+  "label": "Enable Increment",
+  "name": "Auto Repeat-enable_increment"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "increment_tab",
+  "fieldtype": "Tab Break",
+  "insert_after": "status",
+  "label": "Increment Settings",
+  "name": "Auto Repeat-increment_tab"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Auto Repeat",
+  "fieldname": "invoice_generation_col",
+  "fieldtype": "Column Break",
+  "insert_after": "adjustment_rule",
+  "name": "Auto Repeat-invoice_generation_col"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "BOM",
+  "fieldname": "utility_service_request",
+  "fieldtype": "Link",
+  "insert_after": "more_info_tab",
+  "label": "Utility Service Request",
+  "name": "BOM-utility_service_request",
+  "options": "Utility Service Request"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Contact",
+  "fieldname": "is_billing_contact",
+  "fieldtype": "Check",
+  "insert_after": "is_primary_contact",
+  "label": "Is Billing Contact",
+  "name": "Contact-is_billing_contact"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Contract",
+  "fieldname": "auto_repeat",
+  "fieldtype": "Link",
+  "insert_after": "amended_from",
+  "label": "Auto Repeat",
+  "name": "Contract-auto_repeat",
+  "no_copy": 1,
+  "options": "Auto Repeat",
+  "print_hide": 1,
+  "read_only": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Contract",
+  "fieldname": "contract_utilities_section",
+  "fieldtype": "Section Break",
+  "insert_after": "end_date",
+  "label": "Utility Details",
+  "name": "Contract-contract_utilities_section"
+ },
+ {
+  "description": "Rent value used to build rental Sales Invoices. Point Property Suite Settings > Contract Rent Field at this, or at your own field.",
+  "doctype": "Custom Field",
+  "dt": "Contract",
+  "fieldname": "custom_rent_amount",
+  "fieldtype": "Currency",
+  "in_list_view": 1,
+  "insert_after": "party_name",
+  "label": "Rent Amount",
+  "name": "Contract-custom_rent_amount"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Contract",
+  "fieldname": "properties",
+  "fieldtype": "Table",
+  "in_standard_filter": 1,
+  "insert_after": "utility_service_request",
+  "label": "Properties",
+  "name": "Contract-properties",
+  "options": "Contract Utility Property Item"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Contract",
+  "fieldname": "utility_service_request",
+  "fieldtype": "Link",
+  "in_standard_filter": 1,
+  "insert_after": "contract_utilities_section",
+  "label": "Utility Service Request",
+  "name": "Contract-utility_service_request",
+  "options": "Utility Service Request"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Customer",
+  "fieldname": "nrc_or_passport_no",
+  "fieldtype": "Data",
+  "insert_after": "customer_group",
+  "label": "NRC or Passport No",
+  "name": "Customer-nrc_or_passport_no"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Issue",
+  "fieldname": "utility_property",
+  "fieldtype": "Link",
+  "insert_after": "utility_service_request",
+  "label": "Utility Property",
+  "name": "Issue-utility_property",
+  "options": "Utility Property"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Issue",
+  "fieldname": "utility_service_request",
+  "fieldtype": "Link",
+  "insert_after": "email_account",
+  "label": "Utility Service Request",
+  "name": "Issue-utility_service_request",
+  "options": "Utility Service Request"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Item",
+  "fieldname": "is_utility_item",
+  "fieldtype": "Check",
+  "insert_after": "is_sales_item",
+  "label": "Is Utility Item",
+  "name": "Item-is_utility_item"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Item Group",
+  "fieldname": "is_utility_item_group",
+  "fieldtype": "Check",
+  "insert_after": "is_group",
+  "label": "Is Utility Item Group",
+  "name": "Item Group-is_utility_item_group"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Item Price",
+  "fieldname": "is_fixed_meter_charge",
+  "fieldtype": "Check",
+  "insert_after": "item_description",
+  "label": "Is Fixed Meter Charge",
+  "name": "Item Price-is_fixed_meter_charge"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Item Price",
+  "fieldname": "tariffs",
+  "fieldtype": "Table",
+  "insert_after": "section_break_24",
+  "label": "Tariffs",
+  "name": "Item Price-tariffs",
+  "options": "Item Price Tariff"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice",
+  "fieldname": "custom_col",
+  "fieldtype": "Column Break",
+  "insert_after": "utility_service_request",
+  "name": "Sales Invoice-custom_col"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice",
+  "fieldname": "custom_contract",
+  "fieldtype": "Link",
+  "insert_after": "customer",
+  "label": "Contract",
+  "name": "Sales Invoice-custom_contract",
+  "options": "Contract"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice",
+  "fieldname": "custom_utility_billing",
+  "fieldtype": "Section Break",
+  "insert_after": "more_info_tab",
+  "label": "Utility Billing",
+  "name": "Sales Invoice-custom_utility_billing"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice",
+  "fieldname": "meter_readings",
+  "fieldtype": "Table",
+  "insert_after": "items",
+  "label": "Meter Readings",
+  "name": "Sales Invoice-meter_readings",
+  "no_copy": 1,
+  "options": "Sales Invoice Meter Reading",
+  "read_only": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice",
+  "fieldname": "utility_service_request",
+  "fieldtype": "Link",
+  "insert_after": "custom_utility_billing",
+  "label": "Utility Service Request",
+  "name": "Sales Invoice-utility_service_request",
+  "options": "Utility Service Request"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice Item",
+  "fieldname": "block",
+  "fieldtype": "Link",
+  "insert_after": "item_name",
+  "label": "Block",
+  "name": "Sales Invoice Item-block",
+  "options": "Utility Tariff Block"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Invoice Item",
+  "fieldname": "meter_reading",
+  "fieldtype": "Link",
+  "insert_after": "cost_center",
+  "label": "Meter Reading",
+  "name": "Sales Invoice Item-meter_reading",
+  "options": "Meter Reading"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "custom_column",
+  "fieldtype": "Column Break",
+  "insert_after": "utility_service_request",
+  "name": "Sales Order-custom_column"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "custom_utility_billing",
+  "fieldtype": "Section Break",
+  "insert_after": "more_info",
+  "label": "Utility Billing",
+  "name": "Sales Order-custom_utility_billing"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "meter_readings",
+  "fieldtype": "Table",
+  "insert_after": "items",
+  "label": "Meter Readings",
+  "name": "Sales Order-meter_readings",
+  "no_copy": 1,
+  "options": "Sales Order Meter Reading",
+  "read_only": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order",
+  "fieldname": "utility_service_request",
+  "fieldtype": "Link",
+  "insert_after": "custom_utility_billing",
+  "label": "Utility Service Request",
+  "name": "Sales Order-utility_service_request",
+  "options": "Utility Service Request"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order Item",
+  "fieldname": "block",
+  "fieldtype": "Link",
+  "insert_after": "item_name",
+  "label": "Block",
+  "name": "Sales Order Item-block",
+  "options": "Utility Tariff Block"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Sales Order Item",
+  "fieldname": "meter_reading",
+  "fieldtype": "Link",
+  "insert_after": "cost_center",
+  "label": "Meter Reading",
+  "name": "Sales Order Item-meter_reading",
+  "options": "Meter Reading"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Utility Property",
+  "fieldname": "party_name",
+  "fieldtype": "Link",
+  "in_list_view": 1,
+  "insert_after": "status",
+  "label": "Customer / Party",
+  "name": "Utility Property-party_name",
+  "options": "Customer",
+  "permlevel": 1,
+  "read_only": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Warranty Claim",
+  "fieldname": "utility_property",
+  "fieldtype": "Link",
+  "insert_after": "serial_no",
+  "label": "Utility Property",
+  "name": "Warranty Claim-utility_property",
+  "options": "Utility Property"
+ }
+]

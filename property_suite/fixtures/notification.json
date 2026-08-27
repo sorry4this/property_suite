@@ -1,0 +1,25 @@
+[
+ {
+  "channel": "Email",
+  "condition": "",
+  "date_changed": "end_date",
+  "days_in_advance": 30,
+  "doctype": "Notification",
+  "document_type": "Contract Utility Property Item",
+  "enabled": 0,
+  "event": "Days After",
+  "is_standard": 0,
+  "message": "<p>The tenancy for <b>{{ doc.utility_property }}</b> ended on <b>{{ frappe.utils.formatdate(doc.end_date) }}</b>.</p>",
+  "module": "Property Suite",
+  "name": "Tenancy Ending",
+  "recipients": [
+   {
+    "receiver_by_role": "Property Manager"
+   },
+   {
+    "receiver_by_role": "Property User"
+   }
+  ],
+  "subject": "Tenancy Ending: {{ doc.utility_property }}"
+ }
+]

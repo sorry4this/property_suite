@@ -1,0 +1,164 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"psHdr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Property Suite</b></span>\", \"col\": 12}}, {\"id\": \"psRent\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Contract Expiry Alerts\", \"col\": 12}}, {\"id\": \"psMaint\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Maintenance Expiry Alerts\", \"col\": 12}}, {\"id\": \"psFolders\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Folder Quick Access\", \"col\": 12}}, {\"id\": \"psFloors\", \"type\": \"custom_block\", \"data\": {\"custom_block_name\": \"Floor Availability Card\", \"col\": 12}}, {\"id\": \"psSpacer1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"psScMaint\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Maintenance Contract\", \"col\": 3}}, {\"id\": \"psScContract\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Contract\", \"col\": 3}}, {\"id\": \"psScProp\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Utility Property\", \"col\": 3}}, {\"id\": \"psScSettings\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Property Suite Settings\", \"col\": 3}}, {\"id\": \"psSpacer2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"psCardMaint\", \"type\": \"card\", \"data\": {\"card_name\": \"Maintenance\", \"col\": 4}}, {\"id\": \"psCardProp\", \"type\": \"card\", \"data\": {\"card_name\": \"Property Management\", \"col\": 4}}, {\"id\": \"psCardRep\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-08-24 00:00:00.000000",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Contract Expiry Alerts",
+   "label": "Contract Expiry Alerts"
+  },
+  {
+   "custom_block_name": "Maintenance Expiry Alerts",
+   "label": "Maintenance Expiry Alerts"
+  },
+  {
+   "custom_block_name": "Folder Quick Access",
+   "label": "Folder Quick Access"
+  },
+  {
+   "custom_block_name": "Floor Availability Card",
+   "label": "Floor Availability Card"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "organization",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Property Suite",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Maintenance",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Maintenance Contract",
+   "link_count": 0,
+   "link_to": "Maintenance Contract",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Property Management",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Contract",
+   "link_count": 0,
+   "link_to": "Contract",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Utility Property",
+   "link_count": 0,
+   "link_to": "Utility Property",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Property Suite Settings",
+   "link_count": 0,
+   "link_to": "Property Suite Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Floor Availability",
+   "link_count": 0,
+   "link_to": "Floor Availability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Rent Receivables",
+   "link_count": 0,
+   "link_to": "Rent Receivables",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-08-24 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Property Suite",
+ "name": "Property Suite",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 50.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Maintenance Contract",
+   "link_to": "Maintenance Contract",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Contract",
+   "link_to": "Contract",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Utility Property",
+   "link_to": "Utility Property",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Property Suite Settings",
+   "link_to": "Property Suite Settings",
+   "type": "DocType"
+  }
+ ],
+ "title": "Property Suite"
+}
