@@ -5,7 +5,9 @@ app_description = "Property, rental and maintenance-contract extensions for ERPN
 app_email = "you@example.com"
 app_license = "mit"
 
-required_apps = ["erpnext"]
+# Utility Property and the rental doctypes come from utility_billing. Without it
+# Frappe silently skips entire fixture files, so the dependency is declared.
+required_apps = ["erpnext", "utility_billing"]
 
 # ---------------------------------------------------------------------------
 # Desk assets
